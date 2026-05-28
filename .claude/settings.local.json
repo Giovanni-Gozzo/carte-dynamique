@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(conda info *)",
+      "Read(//Users/gmailgozzo/miniconda3/envs/**)",
+      "Read(//Users/gmailgozzo/anaconda3/**)",
+      "Bash(conda activate *)",
+      "Bash(conda run *)",
+      "Read(//Users/gmailgozzo/opt/miniconda3/envs/covid19/bin/**)",
+      "Read(//Users/gmailgozzo/**)",
+      "Bash(/Users/gmailgozzo/miniconda3/envs/covid19/bin/python -c ' *)",
+      "Bash($PYTHON *)",
+      "Bash(/Users/gmailgozzo/miniconda3/envs/covid19/bin/python -m py_compile \"src/phase1_data_acquisition 1.py\")",
+      "Bash(/Users/gmailgozzo/miniconda3/envs/covid19/bin/python -m py_compile src/phase2_preprocessing.py)",
+      "Bash(/Users/gmailgozzo/miniconda3/envs/covid19/bin/python phase2_preprocessing.py)",
+      "Bash(/Users/gmailgozzo/miniconda3/envs/covid19/bin/python *)",
+      "Bash(python3 *)",
+      "Bash(open *)",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(brew --version)",
+      "Bash(git -C /Users/gmailgozzo/covid19 status)",
+      "Bash(brew install *)",
+      "Bash(gh --version)"
+    ]
+  }
+}

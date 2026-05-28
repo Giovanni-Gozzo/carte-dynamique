@@ -1,0 +1,1086 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="11200" height="1800" viewBox="0 0 11200 1800">
+<defs>
+  <style>
+    .slide-bg     { fill: #0f1724; }
+    .slide-bg-alt { fill: #111d2e; }
+    .slide-bg-2   { fill: #0a1628; }
+    .title-main   { font: bold 96px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+    .title-sub    { font: 52px 'Segoe UI', Arial, sans-serif; fill: #7ecfff; }
+    .title-slide  { font: bold 72px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+    .h2           { font: bold 54px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+    .h3           { font: bold 40px 'Segoe UI', Arial, sans-serif; fill: #7ecfff; }
+    .body         { font: 34px 'Segoe UI', Arial, sans-serif; fill: #c8d8e8; }
+    .body-sm      { font: 28px 'Segoe UI', Arial, sans-serif; fill: #a0b4c8; }
+    .body-xs      { font: 23px 'Segoe UI', Arial, sans-serif; fill: #8aabb8; }
+    .mono         { font: 26px 'Courier New', monospace; fill: #b8ffc8; }
+    .mono-sm      { font: 22px 'Courier New', monospace; fill: #7effa8; }
+    .label-pill   { font: bold 28px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+    .label-pill-sm{ font: bold 23px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+    .num-big      { font: bold 110px 'Segoe UI', Arial, sans-serif; fill: #7ecfff; }
+    .num-label    { font: 32px 'Segoe UI', Arial, sans-serif; fill: #7ecfff; }
+    .accent       { fill: #3b82f6; }
+    .accent-2     { fill: #22c55e; }
+    .accent-3     { fill: #f59e0b; }
+    .accent-4     { fill: #ef4444; }
+    .accent-5     { fill: #8b5cf6; }
+    .line-sep     { stroke: #2a3f5f; stroke-width: 2; }
+    .border-card  { fill: #1a2b4a; stroke: #2a4f7a; stroke-width: 2; rx: 12; }
+    .tag          { font: bold 24px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+    .white        { fill: #ffffff; }
+    .slide-num    { font: 28px 'Segoe UI', Arial, sans-serif; fill: #3a5070; }
+  </style>
+</defs>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 1 — TITRE
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(0,0)">
+  <rect width="1600" height="900" class="slide-bg"/>
+  <!-- gradient overlay -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1724"/>
+      <stop offset="100%" style="stop-color:#0a2040"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#grad1)"/>
+
+  <!-- Bande bleue gauche -->
+  <rect x="0" y="0" width="8" height="900" fill="#3b82f6"/>
+
+  <!-- Ligne centrale décorative -->
+  <line x1="0" y1="450" x2="1600" y2="450" stroke="#1a3050" stroke-width="1"/>
+
+  <!-- Icônes décoratifs -->
+  <circle cx="1450" cy="120" r="200" fill="#0a2040" opacity="0.6"/>
+  <circle cx="1480" cy="780" r="150" fill="#0a2040" opacity="0.5"/>
+  <circle cx="150"  cy="820" r="100" fill="#0a2040" opacity="0.4"/>
+
+  <!-- Croix COVID -->
+  <text x="1380" y="70" style="font:bold 120px Arial;fill:#1a3a6a;opacity:0.8">+</text>
+  <text x="80"   y="860" style="font:bold 90px Arial;fill:#1a3a6a;opacity:0.6">🦠</text>
+
+  <!-- Titre principal -->
+  <text x="90" y="280" class="title-main">Analyse COVID-19 France</text>
+  <text x="90" y="370" style="font:bold 72px 'Segoe UI',Arial,sans-serif;fill:#3b82f6;">
+    Pipeline Épidémiologique Complet
+  </text>
+  <line x1="90" y1="400" x2="900" y2="400" stroke="#3b82f6" stroke-width="3"/>
+
+  <!-- Sous-titre -->
+  <text x="90" y="460" class="title-sub">101 départements · Jan 2020 → Mars 2023</text>
+  <text x="90" y="520" class="title-sub">17 sources de données · Clustering · Machine Learning · Dashboard</text>
+
+  <!-- Badges -->
+  <rect x="90"  y="590" width="220" height="50" rx="25" fill="#1a3a6a"/>
+  <text x="200" y="623" text-anchor="middle" class="label-pill">Phase 1 : Data</text>
+
+  <rect x="330" y="590" width="250" height="50" rx="25" fill="#1a4a2a"/>
+  <text x="455" y="623" text-anchor="middle" class="label-pill">Phase 2 : Feature Eng.</text>
+
+  <rect x="600" y="590" width="250" height="50" rx="25" fill="#3a2a60"/>
+  <text x="725" y="623" text-anchor="middle" class="label-pill">Phase 3 : Clustering</text>
+
+  <rect x="870" y="590" width="200" height="50" rx="25" fill="#4a2a1a"/>
+  <text x="970" y="623" text-anchor="middle" class="label-pill">Phase 4 : ML</text>
+
+  <rect x="1090" y="590" width="240" height="50" rx="25" fill="#1a4a3a"/>
+  <text x="1210" y="623" text-anchor="middle" class="label-pill">Phase 5 : Dashboard</text>
+
+  <!-- Sources -->
+  <text x="90" y="750" class="body-sm">Sources : SPF · VAC-SI · SI-DEP · INSEE · AMP Métropole · DREES · Ameli · OpenCovid19-FR</text>
+  <text x="90" y="800" class="body-sm">Modèles : PCA · K-Means · DBSCAN · Ridge · Lasso · Random Forest · HistGradientBoosting · SVR</text>
+  <text x="90" y="850" class="body-sm">Stack : Python · pandas · geopandas · scikit-learn · Plotly.js</text>
+
+  <!-- N° slide -->
+  <text x="1550" y="875" text-anchor="end" class="slide-num">1 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 2 — ARCHITECTURE GLOBALE
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(1600,0)">
+  <rect width="1600" height="900" class="slide-bg-alt"/>
+  <rect x="0" y="0" width="8" height="900" fill="#22c55e"/>
+
+  <text x="90" y="80" class="title-slide">Vue d'ensemble du pipeline</text>
+  <line x1="90" y1="100" x2="1510" y2="100" stroke="#2a4f7a" stroke-width="1.5"/>
+
+  <!-- Phase boxes -->
+  <!-- Phase 1 -->
+  <rect x="60"   y="150" width="240" height="580" rx="14" fill="#0d2a4a" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="60"   y="150" width="240" height="55"  rx="14" fill="#3b82f6"/>
+  <rect x="60"   y="191" width="240" height="14"  fill="#3b82f6"/>
+  <text x="180"  y="192" text-anchor="middle" class="label-pill">Phase 1</text>
+  <text x="180"  y="224" text-anchor="middle" class="body-sm">ACQUISITION</text>
+  <text x="90"   y="280" class="body-xs">17 sources</text>
+  <text x="90"   y="316" class="body-xs">réseau</text>
+  <text x="90"   y="360" class="mono-sm">data.gouv.fr</text>
+  <text x="90"   y="390" class="mono-sm">opendatasoft</text>
+  <text x="90"   y="420" class="mono-sm">GitHub mirrors</text>
+  <text x="90"   y="450" class="mono-sm">Ameli</text>
+  <text x="90"   y="480" class="mono-sm">DREES</text>
+  <text x="90"   y="530" class="body-xs">→ Normalisations</text>
+  <text x="90"   y="560" class="body-xs">→ Taux /100K</text>
+  <text x="90"   y="590" class="body-xs">→ Lag vaccin 14j</text>
+  <text x="90"   y="640" class="body-xs">~10-20 min</text>
+  <text x="180"  y="700" text-anchor="middle" style="font:bold 26px Arial;fill:#3b82f6;">📦</text>
+
+  <!-- Flèche 1→2 -->
+  <line x1="300" y1="440" x2="345" y2="440" stroke="#7ecfff" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- Phase 2 -->
+  <rect x="345"  y="150" width="240" height="580" rx="14" fill="#0d2a1a" stroke="#22c55e" stroke-width="2"/>
+  <rect x="345"  y="150" width="240" height="55"  rx="14" fill="#22c55e"/>
+  <rect x="345"  y="191" width="240" height="14"  fill="#22c55e"/>
+  <text x="465"  y="192" text-anchor="middle" class="label-pill">Phase 2</text>
+  <text x="465"  y="224" text-anchor="middle" class="body-sm" style="fill:#0a1a08">PRÉTRAITEMENT</text>
+  <text x="365"  y="280" class="body-xs">Feature Eng.</text>
+  <text x="365"  y="320" class="mono-sm">new_hosp (diff)</text>
+  <text x="365"  y="350" class="mono-sm">rolling_mean 7j</text>
+  <text x="365"  y="380" class="mono-sm">cfr, icu_pressure</text>
+  <text x="365"  y="410" class="mono-sm">tx_pos_adj_vacc</text>
+  <text x="365"  y="450" class="mono-sm">wave labels (7)</text>
+  <text x="365"  y="500" class="body-xs">→ 113 174 lignes</text>
+  <text x="365"  y="530" class="body-xs">→ 101 depts</text>
+  <text x="365"  y="560" class="body-xs">→ 47 colonnes</text>
+  <text x="365"  y="600" class="body-xs">→ 1 149 jours</text>
+  <text x="465"  y="700" text-anchor="middle" style="font:bold 26px Arial;fill:#22c55e;">⚗️</text>
+
+  <!-- Flèche 2→3 -->
+  <line x1="585" y1="440" x2="630" y2="440" stroke="#7ecfff" stroke-width="3"/>
+  <polygon points="630,433 645,440 630,447" fill="#7ecfff"/>
+
+  <!-- Phase 3 -->
+  <rect x="630"  y="150" width="240" height="580" rx="14" fill="#1a0d2a" stroke="#8b5cf6" stroke-width="2"/>
+  <rect x="630"  y="150" width="240" height="55"  rx="14" fill="#8b5cf6"/>
+  <rect x="630"  y="191" width="240" height="14"  fill="#8b5cf6"/>
+  <text x="750"  y="192" text-anchor="middle" class="label-pill">Phase 3</text>
+  <text x="750"  y="224" text-anchor="middle" class="body-sm">CLUSTERING</text>
+  <text x="650"  y="280" class="body-xs">RobustScaler</text>
+  <text x="650"  y="320" class="mono-sm">PCA (2D/3D)</text>
+  <text x="650"  y="350" class="mono-sm">K-Means k=2</text>
+  <text x="650"  y="380" class="mono-sm">DBSCAN eps=2</text>
+  <text x="650"  y="420" class="body-xs">→ 101 depts</text>
+  <text x="650"  y="450" class="body-xs">→ 15 features</text>
+  <text x="650"  y="490" class="body-xs">→ 2 clusters</text>
+  <text x="650"  y="520" class="body-xs">→ 16 outliers</text>
+  <text x="650"  y="560" class="body-xs">Silhouette: 0.24</text>
+  <text x="750"  y="700" text-anchor="middle" style="font:bold 26px Arial;fill:#8b5cf6;">🔵</text>
+
+  <!-- Flèche 3→4 -->
+  <line x1="870" y1="440" x2="915" y2="440" stroke="#7ecfff" stroke-width="3"/>
+  <polygon points="915,433 930,440 915,447" fill="#7ecfff"/>
+
+  <!-- Phase 4 -->
+  <rect x="915"  y="150" width="240" height="580" rx="14" fill="#2a1a0d" stroke="#f59e0b" stroke-width="2"/>
+  <rect x="915"  y="150" width="240" height="55"  rx="14" fill="#f59e0b"/>
+  <rect x="915"  y="191" width="240" height="14"  fill="#f59e0b"/>
+  <text x="1035" y="192" text-anchor="middle" class="label-pill">Phase 4</text>
+  <text x="1035" y="224" text-anchor="middle" class="body-sm" style="fill:#1a0a00">ML MODELS</text>
+  <text x="935"  y="280" class="body-xs">Cible: hosp_rate</text>
+  <text x="935"  y="320" class="mono-sm">Ridge / Lasso</text>
+  <text x="935"  y="350" class="mono-sm">Random Forest</text>
+  <text x="935"  y="380" class="mono-sm">HistGradBoost</text>
+  <text x="935"  y="410" class="mono-sm">SVR + Ensembles</text>
+  <text x="935"  y="455" class="body-xs">→ R² = 0.974</text>
+  <text x="935"  y="485" class="body-xs">→ MAE = 1.14</text>
+  <text x="935"  y="515" class="body-xs">→ MAPE = 5.8%</text>
+  <text x="935"  y="555" class="body-xs">Split chronologique</text>
+  <text x="935"  y="585" class="body-xs">TimeSeriesSplit CV</text>
+  <text x="1035" y="700" text-anchor="middle" style="font:bold 26px Arial;fill:#f59e0b;">🤖</text>
+
+  <!-- Flèche 4→5 -->
+  <line x1="1155" y1="440" x2="1200" y2="440" stroke="#7ecfff" stroke-width="3"/>
+  <polygon points="1200,433 1215,440 1200,447" fill="#7ecfff"/>
+
+  <!-- Phase 5 -->
+  <rect x="1200" y="150" width="240" height="580" rx="14" fill="#0d2a1a" stroke="#06b6d4" stroke-width="2"/>
+  <rect x="1200" y="150" width="240" height="55"  rx="14" fill="#06b6d4"/>
+  <rect x="1200" y="191" width="240" height="14"  fill="#06b6d4"/>
+  <text x="1320" y="192" text-anchor="middle" class="label-pill">Phase 5</text>
+  <text x="1320" y="224" text-anchor="middle" class="body-sm">DASHBOARD</text>
+  <text x="1220" y="280" class="body-xs">HTML autonome</text>
+  <text x="1220" y="320" class="mono-sm">Plotly.js 2.27</text>
+  <text x="1220" y="350" class="mono-sm">Curseur date</text>
+  <text x="1220" y="380" class="mono-sm">Choroplèthe</text>
+  <text x="1220" y="410" class="mono-sm">KPI cards</text>
+  <text x="1220" y="455" class="body-xs">→ 1.2 MB</text>
+  <text x="1220" y="485" class="body-xs">→ 167 semaines</text>
+  <text x="1220" y="515" class="body-xs">→ 6 indicateurs</text>
+  <text x="1220" y="555" class="body-xs">Zéro serveur</text>
+  <text x="1320" y="700" text-anchor="middle" style="font:bold 26px Arial;fill:#06b6d4;">📊</text>
+
+  <!-- Bas de page -->
+  <text x="800" y="800" text-anchor="middle" class="body-sm">
+    master_dept_daily.csv → dept_clusters_features.csv → global_cluster_labels.csv → best_model.pkl → dashboard_covid.html
+  </text>
+
+  <text x="1550" y="875" text-anchor="end" class="slide-num">2 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 3 — PHASE 1 : SOURCES DE DONNÉES
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(3200,0)">
+  <rect width="1600" height="900" fill="#0c1a30"/>
+  <rect x="0" y="0" width="8" height="900" fill="#3b82f6"/>
+
+  <text x="90" y="75" class="title-slide">Phase 1 — Acquisition des données</text>
+  <text x="90" y="115" class="body-sm">17 sources officielles · Toutes enveloppées try/except · Dégradation gracieuse</text>
+  <line x1="90" y1="130" x2="1510" y2="130" stroke="#2a4f7a" stroke-width="1.5"/>
+
+  <!-- Colonne gauche — sources principales -->
+  <text x="90" y="175" class="h3">Données hospitalières</text>
+  <rect x="90" y="185" width="680" height="280" rx="8" fill="#0d2038" stroke="#1a4a7a" stroke-width="1"/>
+  <text x="110" y="220" class="body-xs">① SPF — Hosp. stock (sexe=0)   hosp · rea · dc · rad</text>
+  <text x="110" y="255" class="body-xs">② Kalisio opendatasoft          day_hosp · day_intcare + polygones DOM</text>
+  <text x="110" y="290" class="body-xs">③c Hosp. par âge (régional)    stratification âge — niveau région</text>
+  <text x="110" y="325" class="body-xs">④ OpenCovid19-FR (GitHub)       combleur 2020 avant le 18/03/2020</text>
+  <text x="110" y="360" class="body-xs">⑰ SI-VIC (DREES)               hosp × statut vaccinal — niveau région</text>
+  <text x="110" y="395" class="body-xs">⑯ FINESS GPS (Atlasanté)       hôpitaux, labos, pharmacies</text>
+  <text x="110" y="440" class="mono-sm">dep_code normalisé → "01".."95", "2A", "2B", "971".."976"</text>
+
+  <text x="90" y="500" class="h3">Tests virologiques (SI-DEP)</text>
+  <rect x="90" y="510" width="680" height="160" rx="8" fill="#0d2038" stroke="#1a4a7a" stroke-width="1"/>
+  <text x="110" y="545" class="body-xs">⑧ SI-DEP ancien (2020–2022)    hebdomadaire · P/T×100 = tx_pos</text>
+  <text x="110" y="580" class="body-xs">⑨ SI-DEP nouveau (2022–2023)   quotidien · Tp=tx_pos · Ti=incidence</text>
+  <text x="110" y="615" class="body-xs">⑩ Indicateurs épidémiques      R0 · Ti/100K · TO (AMP Métropole)</text>
+  <text x="110" y="655" class="mono-sm">cl_age90=="0" → toutes tranches d'âge (apply_age_filter)</text>
+
+  <!-- Colonne droite -->
+  <text x="820" y="175" class="h3">Vaccination (VAC-SI)</text>
+  <rect x="820" y="185" width="720" height="200" rx="8" fill="#0d2038" stroke="#1a4a7a" stroke-width="1"/>
+  <text x="840" y="220" class="body-xs">⑤ Vaccination par dept          couv_dose1 · couv_complet · n_cum_*</text>
+  <text x="840" y="255" class="body-xs">⑥ Vaccination par âge+dept      clage_vacsi: 0=tous, 4→80+</text>
+  <text x="840" y="290" class="body-xs">⑭ Vaccination par marque        Pfizer, Moderna, AZ, Janssen, Novavax</text>
+  <text x="840" y="325" class="body-xs">⑫⑬ Vaccination lieu/injecteur  national — centre, cabinet, EHPAD...</text>
+  <text x="840" y="365" class="mono-sm">clage_vacsi==0 → toutes tranches · couv_complet_lag14 = shift(14)</text>
+
+  <text x="820" y="425" class="h3">Géographie &amp; Divers</text>
+  <rect x="820" y="435" width="720" height="160" rx="8" fill="#0d2038" stroke="#1a4a7a" stroke-width="1"/>
+  <text x="840" y="470" class="body-xs">① GeoJSON frontières            gregoiredavid/france-geojson (GitHub)</text>
+  <text x="840" y="505" class="body-xs">⑦ Population INSEE 2020         101 depts hardcodés · total ~67M</text>
+  <text x="840" y="540" class="body-xs">⑪ Centres vaccination GPS       opendatasoft · lat/lon parsing</text>
+  <text x="840" y="575" class="body-xs">⑮ Variants COVID (DREES)        appariement SI-VIC×SI-DEP×VAC-SI</text>
+
+  <!-- Post-traitement -->
+  <text x="90" y="715" class="h3">Post-traitements automatiques</text>
+  <rect x="90" y="725" width="680" height="110" rx="8" fill="#0d2038" stroke="#1a4a7a" stroke-width="1"/>
+  <text x="110" y="760" class="mono-sm">hosp_rate_100k = hosp / population × 100 000</text>
+  <text x="110" y="793" class="mono-sm">couv_complet_lag14 = groupby("dep").shift(14)</text>
+  <text x="110" y="826" class="body-xs">Merge Readiness Check : GeoJSON ∩ SPF ∩ INSEE → codes communs</text>
+
+  <rect x="820" y="640" width="720" height="175" rx="8" fill="#1a2a40" stroke="#3b82f6" stroke-width="1"/>
+  <text x="840" y="670" class="h3">Fichiers produits par Phase 1</text>
+  <text x="840" y="705" class="mono-sm">data/raw/         departements.geojson · hospitalisations.csv</text>
+  <text x="840" y="735" class="mono-sm">data/labs/        sidep_old.csv · sidep_new.csv · indicateurs_suivi.csv</text>
+  <text x="840" y="765" class="mono-sm">data/vaccines/    vaccination_dept.csv · vaccination_lag14.csv</text>
+  <text x="840" y="795" class="mono-sm">data/locations/   centres_vaccination.csv</text>
+
+  <text x="1550" y="875" text-anchor="end" class="slide-num">3 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 4 — PHASE 2 : FEATURE ENGINEERING
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(4800,0)">
+  <rect width="1600" height="900" fill="#0c1a18"/>
+  <rect x="0" y="0" width="8" height="900" fill="#22c55e"/>
+
+  <text x="90" y="75" class="title-slide">Phase 2 — Prétraitement &amp; Feature Engineering</text>
+  <text x="90" y="115" class="body-sm">Input : 8 fichiers bruts → Output : master_dept_daily.csv (113 174 × 47)</text>
+  <line x1="90" y1="130" x2="1510" y2="130" stroke="#1a4a2a" stroke-width="1.5"/>
+
+  <!-- Flux principal -->
+  <!-- Etape 1 : base hosp -->
+  <rect x="60"  y="155" width="230" height="430" rx="10" fill="#0a2015" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="60"  y="155" width="230" height="44" rx="10" fill="#22c55e"/>
+  <rect x="60"  y="185" width="230" height="14" fill="#22c55e"/>
+  <text x="175" y="188" text-anchor="middle" class="label-pill-sm">1 Hosp. (SPF)</text>
+  <text x="80"  y="230" class="mono-sm">hosp, rea, dc, rad</text>
+  <text x="80"  y="262" class="mono-sm">new_hosp = diff</text>
+  <text x="80"  y="290" class="mono-sm">clip(lower=0)</text>
+  <text x="80"  y="322" class="mono-sm">rolling 7j</text>
+  <text x="80"  y="354" class="mono-sm">hosp_rate /100K</text>
+  <text x="80"  y="386" class="mono-sm">rea_rate /100K</text>
+  <text x="80"  y="418" class="mono-sm">dc_rate /100K</text>
+  <text x="80"  y="452" class="mono-sm">new_hosp_rate</text>
+  <text x="80"  y="484" class="mono-sm">new_dc_rate</text>
+  <text x="80"  y="520" class="body-xs">sexe == 0 filtré</text>
+  <text x="80"  y="548" class="body-xs">en Phase 1</text>
+
+  <!-- Flèche -->
+  <line x1="290" y1="370" x2="320" y2="370" stroke="#22c55e" stroke-width="2"/>
+  <polygon points="320,364 334,370 320,376" fill="#22c55e"/>
+
+  <!-- Etape 2 : SI-DEP -->
+  <rect x="320" y="155" width="210" height="430" rx="10" fill="#0a2015" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="320" y="155" width="210" height="44" rx="10" fill="#1a7a3a"/>
+  <rect x="320" y="185" width="210" height="14" fill="#1a7a3a"/>
+  <text x="425" y="188" text-anchor="middle" class="label-pill-sm">2 SI-DEP</text>
+  <text x="340" y="230" class="mono-sm">tx_pos = P/T×100</text>
+  <text x="340" y="260" class="mono-sm">tx_pos_7j (roll.)</text>
+  <text x="340" y="300" class="body-xs">Ancien: hebdo</text>
+  <text x="340" y="326" class="body-xs">semaine_glissante</text>
+  <text x="340" y="355" class="body-xs">Nouveau: quotidien</text>
+  <text x="340" y="381" class="body-xs">Tp → tx_pos</text>
+  <text x="340" y="420" class="body-xs">Concat + dedup</text>
+  <text x="340" y="446" class="body-xs">sur (dep, jour)</text>
+
+  <!-- Flèche -->
+  <line x1="530" y1="370" x2="560" y2="370" stroke="#22c55e" stroke-width="2"/>
+  <polygon points="560,364 574,370 560,376" fill="#22c55e"/>
+
+  <!-- Etape 3 : Vaccination -->
+  <rect x="560" y="155" width="210" height="430" rx="10" fill="#0a2015" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="560" y="155" width="210" height="44" rx="10" fill="#0f5a28"/>
+  <rect x="560" y="185" width="210" height="14" fill="#0f5a28"/>
+  <text x="665" y="188" text-anchor="middle" class="label-pill-sm">3 Vaccination</text>
+  <text x="580" y="230" class="mono-sm">couv_dose1 %</text>
+  <text x="580" y="260" class="mono-sm">couv_complet %</text>
+  <text x="580" y="290" class="mono-sm">n_cum_dose1</text>
+  <text x="580" y="320" class="mono-sm">n_cum_complet</text>
+  <text x="580" y="360" class="mono-sm">couv_lag14</text>
+  <text x="580" y="400" class="body-xs">shift(14) par dept</text>
+  <text x="580" y="430" class="body-xs">immunité effective</text>
+
+  <!-- Flèche -->
+  <line x1="770" y1="370" x2="800" y2="370" stroke="#22c55e" stroke-width="2"/>
+  <polygon points="800,364 814,370 800,376" fill="#22c55e"/>
+
+  <!-- Etape 4 : Indicateurs -->
+  <rect x="800" y="155" width="210" height="430" rx="10" fill="#0a2015" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="800" y="155" width="210" height="44" rx="10" fill="#0c4a20"/>
+  <rect x="800" y="185" width="210" height="14" fill="#0c4a20"/>
+  <text x="905" y="188" text-anchor="middle" class="label-pill-sm">4 Indicateurs</text>
+  <text x="820" y="235" class="mono-sm">R0 (taux reprod.)</text>
+  <text x="820" y="265" class="mono-sm">R0_7j = roll 7j</text>
+  <text x="820" y="295" class="mono-sm">Ti /100K (incid.)</text>
+  <text x="820" y="325" class="mono-sm">TO (occup. réa)</text>
+  <text x="820" y="365" class="body-xs">Détection dyn.</text>
+  <text x="820" y="391" class="body-xs">des noms de col.</text>
+  <text x="820" y="420" class="body-xs">R0 fill=9.5%</text>
+
+  <!-- Flèche -->
+  <line x1="1010" y1="370" x2="1040" y2="370" stroke="#22c55e" stroke-width="2"/>
+  <polygon points="1040,364 1054,370 1040,376" fill="#22c55e"/>
+
+  <!-- Etape 5 : Features dérivées -->
+  <rect x="1040" y="155" width="230" height="430" rx="10" fill="#0a2015" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="1040" y="155" width="230" height="44" rx="10" fill="#064a18"/>
+  <rect x="1040" y="185" width="230" height="14" fill="#064a18"/>
+  <text x="1155" y="188" text-anchor="middle" class="label-pill-sm">5 Features dérivées</text>
+  <text x="1060" y="232" class="mono-sm">cfr = dc/(dc+rad)×100</text>
+  <text x="1060" y="262" class="mono-sm">icu_pressure = rea/hosp</text>
+  <text x="1060" y="292" class="mono-sm">tx_pos_adj_vacc</text>
+  <text x="1060" y="322" class="mono-sm">= tx_pos × (1-lag14)</text>
+  <text x="1060" y="360" class="mono-sm">week / year / month</text>
+  <text x="1060" y="390" class="mono-sm">day_of_week</text>
+  <text x="1060" y="420" class="mono-sm">is_weekend</text>
+  <text x="1060" y="450" class="mono-sm">is_dom</text>
+  <text x="1060" y="490" class="body-xs">7 vagues épidémiques</text>
+  <text x="1060" y="516" class="body-xs">merge vectorisé</text>
+
+  <!-- Flèche finale -->
+  <line x1="1270" y1="370" x2="1310" y2="370" stroke="#22c55e" stroke-width="2"/>
+  <polygon points="1310,364 1324,370 1310,376" fill="#22c55e"/>
+
+  <!-- Output -->
+  <rect x="1320" y="225" width="220" height="250" rx="10" fill="#05300f" stroke="#22c55e" stroke-width="2"/>
+  <text x="1430" y="265" text-anchor="middle" class="label-pill-sm" style="fill:#22c55e;">OUTPUT</text>
+  <text x="1340" y="305" class="mono-sm">master_dept</text>
+  <text x="1340" y="335" class="mono-sm">_daily.csv</text>
+  <text x="1340" y="375" class="body-xs">113 174 lignes</text>
+  <text x="1340" y="401" class="body-xs">101 depts</text>
+  <text x="1340" y="427" class="body-xs">47 colonnes</text>
+  <text x="1340" y="453" class="body-xs">Jan2020→Mar2023</text>
+
+  <!-- Opencovidfr -->
+  <rect x="90" y="620" width="430" height="100" rx="8" fill="#0a2015" stroke="#0f5a28" stroke-width="1"/>
+  <text x="110" y="652" class="h3">Comblement 2020 (OpenCovid19-FR)</text>
+  <text x="110" y="684" class="body-xs">Données avant 2020-03-18 (début SPF) prépendées au master</text>
+  <text x="110" y="712" class="body-xs">hospitalises, reanimation, deces, gueris → hosp, rea, dc, rad</text>
+
+  <!-- Vagues -->
+  <rect x="560" y="620" width="700" height="210" rx="8" fill="#0a2015" stroke="#0f5a28" stroke-width="1"/>
+  <text x="580" y="656" class="h3">7 Vagues épidémiques</text>
+  <text x="580" y="690" class="body-xs">V1 Mar–Juin 2020 · V2 Sep 2020–Fév 2021 · V3 Mar–Juin 2021 (Alpha)</text>
+  <text x="580" y="720" class="body-xs">V4 Juil–Nov 2021 (Delta) · V5 Déc 2021–Mar 2022 (Omicron BA.1)</text>
+  <text x="580" y="750" class="body-xs">V6 Avr–Juil 2022 (Omicron BA.2/BA.5) · V7 Oct 2022–Fév 2023</text>
+  <text x="580" y="790" class="mono-sm">wave = 0 pour les périodes inter-vagues</text>
+  <text x="580" y="820" class="body-xs">Filtre codes parasites ("00", "20") via référentiel INSEE</text>
+
+  <text x="1550" y="875" text-anchor="end" class="slide-num">4 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 5 — PHASE 3 : CLUSTERING
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(6400,0)">
+  <rect width="1600" height="900" fill="#100a20"/>
+  <rect x="0" y="0" width="8" height="900" fill="#8b5cf6"/>
+
+  <text x="90" y="75" class="title-slide">Phase 3 — Clustering épidémiologique</text>
+  <text x="90" y="115" class="body-sm">101 depts × 15 features agrégées → K-Means k=2 + DBSCAN</text>
+  <line x1="90" y1="130" x2="1510" y2="130" stroke="#2a1a5a" stroke-width="1.5"/>
+
+  <!-- Pipeline clustering -->
+  <!-- Box 1 : matrice -->
+  <rect x="60"  y="155" width="280" height="350" rx="10" fill="#1a0a2a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="60"  y="155" width="280" height="44" rx="10" fill="#8b5cf6"/>
+  <rect x="60"  y="185" width="280" height="14" fill="#8b5cf6"/>
+  <text x="200" y="188" text-anchor="middle" class="label-pill-sm">Matrice de features</text>
+  <text x="80"  y="232" class="body-xs">96 depts métropole (DOM mis de côté)</text>
+  <text x="80"  y="260" class="body-xs">Features : mean/max par vague (wave&gt;0)</text>
+  <text x="80"  y="296" class="mono-sm">hosp_rate_mean/max</text>
+  <text x="80"  y="322" class="mono-sm">new_hosp_rate_mean/max</text>
+  <text x="80"  y="348" class="mono-sm">rea_rate_mean/max</text>
+  <text x="80"  y="374" class="mono-sm">icu_pressure_mean/max</text>
+  <text x="80"  y="400" class="mono-sm">cfr_mean/max</text>
+  <text x="80"  y="426" class="mono-sm">tx_pos_mean/max</text>
+  <text x="80"  y="452" class="mono-sm">couv_complet_max</text>
+  <text x="80"  y="478" class="body-xs">R0 exclu (fill=9.5%)</text>
+
+  <!-- Flèche -->
+  <line x1="340" y1="330" x2="375" y2="330" stroke="#8b5cf6" stroke-width="2"/>
+  <polygon points="375,324 389,330 375,336" fill="#8b5cf6"/>
+
+  <!-- Box 2 : scaler -->
+  <rect x="375" y="205" width="200" height="220" rx="10" fill="#1a0a2a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="375" y="205" width="200" height="40" rx="10" fill="#5a2a9a"/>
+  <rect x="375" y="231" width="200" height="14" fill="#5a2a9a"/>
+  <text x="475" y="234" text-anchor="middle" class="label-pill-sm">RobustScaler</text>
+  <text x="395" y="275" class="body-xs">Centre : médiane</text>
+  <text x="395" y="301" class="body-xs">Échelle : IQR</text>
+  <text x="395" y="335" class="body-xs">Résistant aux</text>
+  <text x="395" y="360" class="body-xs">outliers (Paris…)</text>
+  <text x="395" y="395" class="body-xs">≠ StandardScaler</text>
+
+  <!-- Flèche -->
+  <line x1="575" y1="315" x2="610" y2="315" stroke="#8b5cf6" stroke-width="2"/>
+  <polygon points="610,309 624,315 610,321" fill="#8b5cf6"/>
+
+  <!-- Box 3 : PCA -->
+  <rect x="610" y="155" width="240" height="310" rx="10" fill="#1a0a2a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="610" y="155" width="240" height="44" rx="10" fill="#4a1a8a"/>
+  <rect x="610" y="185" width="240" height="14" fill="#4a1a8a"/>
+  <text x="730" y="188" text-anchor="middle" class="label-pill-sm">PCA Analysis</text>
+  <text x="630" y="230" class="body-xs">Full PCA → variance cumulée</text>
+  <text x="630" y="258" class="mono-sm">90% variance : 7 compos.</text>
+  <text x="630" y="285" class="mono-sm">95% variance : 8 compos.</text>
+  <text x="630" y="320" class="body-xs">PC1 ← sévérité hosp.</text>
+  <text x="630" y="346" class="mono-sm">rea_rate_max: +0.421</text>
+  <text x="630" y="372" class="mono-sm">hosp_rate_mean: +0.370</text>
+  <text x="630" y="398" class="body-xs">PC2 ← dynamique nouvelles hosp.</text>
+  <text x="630" y="424" class="mono-sm">Projection 2D et 3D</text>
+  <text x="630" y="450" class="mono-sm">→ pca_components.csv</text>
+
+  <!-- K-Means -->
+  <rect x="880" y="155" width="320" height="490" rx="10" fill="#1a0a2a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="880" y="155" width="320" height="44" rx="10" fill="#3a1a7a"/>
+  <rect x="880" y="185" width="320" height="14" fill="#3a1a7a"/>
+  <text x="1040" y="188" text-anchor="middle" class="label-pill-sm">K-Means — k optimal</text>
+  <text x="900" y="228" class="body-xs">k testé : 2 → 10 (n_init=20, max_iter=500)</text>
+  <text x="900" y="258" class="body-xs">3 critères → vote majoritaire</text>
+
+  <!-- Tableau métriques -->
+  <rect x="896" y="270" width="288" height="120" rx="5" fill="#0d0820"/>
+  <text x="905" y="296" class="body-xs" style="fill:#8b5cf6;">Critère</text>
+  <text x="1080" y="296" class="body-xs" style="fill:#8b5cf6;">k opt.</text>
+  <text x="1140" y="296" class="body-xs" style="fill:#8b5cf6;">Valeur</text>
+  <line x1="896" y1="302" x2="1184" y2="302" stroke="#3a1a6a" stroke-width="1"/>
+  <text x="905" y="326" class="body-xs">Coude (max Δinertia)</text>
+  <text x="1080" y="326" class="body-xs">—</text>
+  <text x="905" y="356" class="body-xs">Silhouette (max)</text>
+  <text x="1080" y="356" class="body-xs">—</text>
+  <text x="905" y="386" class="body-xs">Calinski-Harabász</text>
+  <text x="1080" y="386" class="body-xs">—</text>
+
+  <text x="900" y="420" style="font:bold 30px Arial;fill:#f59e0b;">Résultat : k = 2</text>
+  <text x="900" y="450" class="mono-sm">KMeans(n_init=50, max_iter=1000)</text>
+
+  <!-- Scores -->
+  <rect x="896" y="460" width="288" height="120" rx="5" fill="#0d0820"/>
+  <text x="905" y="486" class="body-xs" style="fill:#8b5cf6;">Métrique qualité</text>
+  <text x="1080" y="486" class="body-xs" style="fill:#8b5cf6;">Score</text>
+  <text x="905" y="512" class="body-xs">Silhouette</text>
+  <text x="1080" y="512" class="body-xs" style="fill:#22c55e;">0.2406</text>
+  <text x="905" y="538" class="body-xs">Calinski-Harabász</text>
+  <text x="1080" y="538" class="body-xs" style="fill:#22c55e;">26.7</text>
+  <text x="905" y="564" class="body-xs">Davies-Bouldin</text>
+  <text x="1080" y="564" class="body-xs" style="fill:#22c55e;">1.60</text>
+
+  <!-- DBSCAN -->
+  <rect x="1230" y="155" width="310" height="490" rx="10" fill="#1a0a2a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="1230" y="155" width="310" height="44" rx="10" fill="#2a0a6a"/>
+  <rect x="1230" y="185" width="310" height="14" fill="#2a0a6a"/>
+  <text x="1385" y="188" text-anchor="middle" class="label-pill-sm">DBSCAN</text>
+  <text x="1250" y="228" class="body-xs">Espace PCA réduit (n_90 compos.)</text>
+  <text x="1250" y="258" class="body-xs">eps × min_samples grid search</text>
+
+  <rect x="1246" y="265" width="278" height="130" rx="5" fill="#0d0820"/>
+  <text x="1255" y="291" class="body-xs" style="fill:#8b5cf6;">Paramètre</text>
+  <text x="1400" y="291" class="body-xs" style="fill:#8b5cf6;">Optimum</text>
+  <text x="1255" y="317" class="body-xs">eps</text>
+  <text x="1400" y="317" class="body-xs" style="fill:#22c55e;">2.0</text>
+  <text x="1255" y="343" class="body-xs">min_samples</text>
+  <text x="1400" y="343" class="body-xs" style="fill:#22c55e;">3</text>
+  <text x="1255" y="369" class="body-xs">Clusters trouvés</text>
+  <text x="1400" y="369" class="body-xs" style="fill:#22c55e;">2</text>
+  <text x="1255" y="395" class="body-xs">Outliers (bruit)</text>
+  <text x="1400" y="395" class="body-xs" style="fill:#ef4444;">16 depts</text>
+
+  <text x="1250" y="435" class="body-xs">Silhouette: 0.1268</text>
+  <text x="1250" y="462" class="body-xs">DOM : cluster = -2 (exclus)</text>
+  <text x="1250" y="495" class="body-xs">DOM réassignés au centroïde</text>
+  <text x="1250" y="521" class="body-xs">K-Means le plus proche</text>
+  <text x="1250" y="555" class="body-xs">Avantage vs K-Means :</text>
+  <text x="1250" y="581" class="body-xs">détecte vrais outliers</text>
+  <text x="1250" y="607" class="body-xs">pas de forme sphérique imposée</text>
+
+  <!-- Bas : profils clusters -->
+  <rect x="60" y="545" width="820" height="280" rx="10" fill="#1a0a2a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="80" y="578" class="h3">Profils des 2 clusters (K-Means, métropole)</text>
+  <line x1="80" y1="590" x2="870" y2="590" stroke="#3a1a6a" stroke-width="1"/>
+
+  <!-- Tableau profils -->
+  <text x="80"  y="618" class="body-xs" style="fill:#8b5cf6;">Métrique</text>
+  <text x="420" y="618" class="body-xs" style="fill:#ef4444;">Cluster 0 (25 depts)</text>
+  <text x="620" y="618" class="body-xs" style="fill:#3b82f6;">Cluster 1 (71 depts)</text>
+  <line x1="80" y1="625" x2="870" y2="625" stroke="#3a1a6a" stroke-width="1"/>
+
+  <text x="80"  y="654" class="body-xs">hosp_rate_mean (/100K)</text>
+  <text x="420" y="654" style="font:bold 28px Arial;fill:#ef4444;">37.1</text>
+  <text x="620" y="654" style="font:bold 28px Arial;fill:#3b82f6;">22.5</text>
+
+  <text x="80"  y="685" class="body-xs">tx_pos_mean (%)</text>
+  <text x="420" y="685" class="body-xs" style="fill:#ef4444;">9.5%</text>
+  <text x="620" y="685" class="body-xs" style="fill:#3b82f6;">11.3%</text>
+
+  <text x="80"  y="716" class="body-xs">couv_complet_max (%)</text>
+  <text x="420" y="716" class="body-xs" style="fill:#ef4444;">75.2%</text>
+  <text x="620" y="716" class="body-xs" style="fill:#3b82f6;">79.4%</text>
+
+  <text x="80"  y="747" class="body-xs">cfr_mean (%)</text>
+  <text x="420" y="747" class="body-xs" style="fill:#ef4444;">18.4%</text>
+  <text x="620" y="747" class="body-xs" style="fill:#3b82f6;">17.8%</text>
+
+  <text x="80"  y="778" class="body-xs">Population moy.</text>
+  <text x="420" y="778" class="body-xs" style="fill:#ef4444;">1 082 K</text>
+  <text x="620" y="778" class="body-xs" style="fill:#3b82f6;">531 K</text>
+
+  <text x="80"  y="802" class="body-xs" style="fill:#ef4444;">→ Forte sévérité, densité urbaine élevée (IDF, PACA…)</text>
+  <text x="80"  y="822" class="body-xs" style="fill:#3b82f6;">→ Sévérité modérée, diffusion plus large, meilleure vaccination</text>
+
+  <text x="1550" y="875" text-anchor="end" class="slide-num">5 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 6 — PHASE 4 : MACHINE LEARNING
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(8000,0)">
+  <rect width="1600" height="900" fill="#110c04"/>
+  <rect x="0" y="0" width="8" height="900" fill="#f59e0b"/>
+
+  <text x="90" y="75" class="title-slide">Phase 4 — Modèles Machine Learning</text>
+  <text x="90" y="115" class="body-sm">Cible : hosp_rate (/100K) · 15 features · Split chronologique 80/20 · TimeSeriesSplit CV</text>
+  <line x1="90" y1="130" x2="1510" y2="130" stroke="#3a2a0a" stroke-width="1.5"/>
+
+  <!-- Features -->
+  <rect x="60" y="145" width="380" height="460" rx="10" fill="#1a100a" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="60" y="145" width="380" height="44" rx="10" fill="#f59e0b"/>
+  <rect x="60" y="175" width="380" height="14" fill="#f59e0b"/>
+  <text x="250" y="178" text-anchor="middle" class="label-pill-sm" style="fill:#000;">Features (15)</text>
+  <text x="80"  y="222" class="h3">Variables retardées (lags)</text>
+  <text x="80"  y="255" class="mono-sm">hosp_rate_lag7       autorégressif J-7</text>
+  <text x="80"  y="280" class="mono-sm">hosp_rate_lag14      autorégressif J-14</text>
+  <text x="80"  y="305" class="mono-sm">new_hosp_rate_lag7   flux admission J-7</text>
+  <text x="80"  y="330" class="mono-sm">new_hosp_rate_lag1   admissions hier</text>
+  <text x="80"  y="355" class="mono-sm">tx_pos_7j_lag7       positivité J-7→hospit</text>
+  <text x="80"  y="380" class="mono-sm">couv_complet_lag14   vaccination eff.</text>
+  <text x="80"  y="420" class="h3">Concurrent (lag=0)</text>
+  <text x="80"  y="453" class="mono-sm">rea_rate             taux réa /100K</text>
+  <text x="80"  y="478" class="mono-sm">TO                   occupation réa %</text>
+  <text x="80"  y="503" class="mono-sm">icu_pressure         rea/hosp ratio</text>
+  <text x="80"  y="543" class="h3">Contextuelles</text>
+  <text x="80"  y="576" class="mono-sm">wave · kmeans_cluster · is_dom</text>
+  <text x="80"  y="601" class="mono-sm">month · year · day_of_week</text>
+
+  <!-- Modèles -->
+  <rect x="460" y="145" width="700" height="620" rx="10" fill="#1a100a" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="460" y="145" width="700" height="44" rx="10" fill="#d08000"/>
+  <rect x="460" y="175" width="700" height="14" fill="#d08000"/>
+  <text x="810" y="178" text-anchor="middle" class="label-pill-sm" style="fill:#000;">Comparaison modèles (Test R²)</text>
+
+  <!-- Barres horizontales des modèles -->
+  <!-- HistGradientBoosting -->
+  <rect x="480" y="205" width="600" height="44" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="205" width="575" height="44" rx="4" fill="#22c55e" opacity="0.3"/>
+  <text x="490" y="234" class="body-xs" style="fill:#22c55e;">HistGradientBoosting</text>
+  <text x="1060" y="234" class="body-xs" style="fill:#22c55e;font-weight:bold;">R² 0.958 ★</text>
+
+  <rect x="480" y="257" width="600" height="40" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="257" width="543" height="40" rx="4" fill="#3b82f6" opacity="0.3"/>
+  <text x="490" y="283" class="body-xs">WeightedVoting (ensemble)</text>
+  <text x="1060" y="283" class="body-xs">R² 0.938</text>
+
+  <rect x="480" y="305" width="600" height="40" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="305" width="530" height="40" rx="4" fill="#3b82f6" opacity="0.25"/>
+  <text x="490" y="331" class="body-xs">ManualStack (ensemble)</text>
+  <text x="1060" y="331" class="body-xs">R² 0.920</text>
+
+  <rect x="480" y="353" width="600" height="40" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="353" width="526" height="40" rx="4" fill="#3b82f6" opacity="0.2"/>
+  <text x="490" y="379" class="body-xs">ExtraTrees</text>
+  <text x="1060" y="379" class="body-xs">R² 0.917</text>
+
+  <rect x="480" y="401" width="600" height="40" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="401" width="526" height="40" rx="4" fill="#3b82f6" opacity="0.2"/>
+  <text x="490" y="427" class="body-xs">Random Forest</text>
+  <text x="1060" y="427" class="body-xs">R² 0.917</text>
+
+  <rect x="480" y="449" width="600" height="40" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="449" width="521" height="40" rx="4" fill="#f59e0b" opacity="0.2"/>
+  <text x="490" y="475" class="body-xs">Lasso</text>
+  <text x="1060" y="475" class="body-xs">R² 0.911</text>
+
+  <rect x="480" y="497" width="600" height="40" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="497" width="500" height="40" rx="4" fill="#f59e0b" opacity="0.15"/>
+  <text x="490" y="523" class="body-xs">SVR (RBF)</text>
+  <text x="1060" y="523" class="body-xs">R² 0.876</text>
+
+  <rect x="480" y="545" width="600" height="40" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="545" width="449" height="40" rx="4" fill="#f59e0b" opacity="0.12"/>
+  <text x="490" y="571" class="body-xs">Ridge</text>
+  <text x="1060" y="571" class="body-xs">R² 0.790</text>
+
+  <rect x="480" y="593" width="600" height="40" rx="4" fill="#0d1a08"/>
+  <rect x="480" y="593" width="21" height="40" rx="4" fill="#ef4444" opacity="0.3"/>
+  <text x="490" y="619" class="body-xs">Baseline (Médiane)</text>
+  <text x="1060" y="619" class="body-xs" style="fill:#ef4444;">R² −0.036</text>
+
+  <!-- Split info -->
+  <rect x="480" y="645" width="600" height="100" rx="6" fill="#0d0a04" stroke="#5a4000" stroke-width="1"/>
+  <text x="500" y="675" class="body-xs">Split chronologique (pas de shuffle) : 80% train / 20% test</text>
+  <text x="500" y="702" class="body-xs">Train : Jan 2021 → Mai 2022 (48 172 lignes)</text>
+  <text x="500" y="729" class="body-xs">Test  : Mai 2022 → Août 2022 (12 043 lignes)</text>
+
+  <!-- Best model details -->
+  <rect x="1180" y="145" width="370" height="470" rx="10" fill="#1a100a" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="1180" y="145" width="370" height="44" rx="10" fill="#a06000"/>
+  <rect x="1180" y="175" width="370" height="14" fill="#a06000"/>
+  <text x="1365" y="178" text-anchor="middle" class="label-pill-sm" style="fill:#fff;">Meilleur modèle après tuning</text>
+
+  <text x="1200" y="222" style="font:bold 36px Arial;fill:#f59e0b;">HistGradientBoosting</text>
+  <text x="1200" y="256" class="body-xs">RandomizedSearchCV · 40 iter × 5 folds</text>
+
+  <rect x="1196" y="268" width="338" height="180" rx="6" fill="#0d0a04"/>
+  <text x="1210" y="294" class="body-xs" style="fill:#f59e0b;">Métrique finale</text>
+  <text x="1360" y="294" class="body-xs" style="fill:#f59e0b;">Valeur</text>
+  <line x1="1196" y1="300" x2="1534" y2="300" stroke="#3a2a0a" stroke-width="1"/>
+  <text x="1210" y="324" class="body-xs">R² test</text>
+  <text x="1360" y="324" style="font:bold 30px Arial;fill:#22c55e;">0.9744</text>
+  <text x="1210" y="354" class="body-xs">MAE (hosp/100K)</text>
+  <text x="1360" y="354" style="font:bold 30px Arial;fill:#22c55e;">1.140</text>
+  <text x="1210" y="384" class="body-xs">RMSE</text>
+  <text x="1360" y="384" style="font:bold 28px Arial;fill:#22c55e;">1.946</text>
+  <text x="1210" y="414" class="body-xs">MAPE</text>
+  <text x="1360" y="414" style="font:bold 28px Arial;fill:#22c55e;">5.80%</text>
+  <text x="1210" y="444" class="body-xs">Overfit gap</text>
+  <text x="1360" y="444" class="body-xs" style="fill:#22c55e;">0.036 ✓</text>
+
+  <text x="1200" y="478" class="body-xs">Pipeline : RobustScaler + HistGB</text>
+  <text x="1200" y="504" class="body-xs">Sérialisé : best_model.pkl</text>
+  <text x="1200" y="530" class="body-xs">Contient features list + scores</text>
+  <text x="1200" y="556" class="body-xs">→ usage direct sur données brutes</text>
+
+  <!-- Hyperparamètres -->
+  <rect x="1180" y="628" width="370" height="205" rx="10" fill="#1a100a" stroke="#f59e0b" stroke-width="1"/>
+  <text x="1200" y="658" class="h3">Espace de recherche</text>
+  <text x="1200" y="686" class="mono-sm">max_iter       200–800</text>
+  <text x="1200" y="712" class="mono-sm">max_depth      3–10</text>
+  <text x="1200" y="738" class="mono-sm">learning_rate  0.01–0.16</text>
+  <text x="1200" y="764" class="mono-sm">l2_reg         0.0–1.0</text>
+  <text x="1200" y="790" class="mono-sm">min_samples_leaf 10–60</text>
+  <text x="1200" y="818" class="body-xs">TimeSeriesSplit(5) — intégrité temporelle</text>
+
+  <!-- Note bas -->
+  <rect x="60" y="630" width="380" height="140" rx="8" fill="#1a100a" stroke="#5a3000" stroke-width="1"/>
+  <text x="80" y="660" class="h3">Ensembles</text>
+  <text x="80" y="690" class="body-xs">A) Weighted Voting : moy. pond. top-3</text>
+  <text x="80" y="716" class="body-xs">   poids ∝ R² test de chaque modèle</text>
+  <text x="80" y="746" class="body-xs">B) Manual Stacking : prédictions OOF</text>
+  <text x="80" y="772" class="body-xs">   via TimeSeriesSplit → Ridge méta</text>
+
+  <text x="1550" y="875" text-anchor="end" class="slide-num">6 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 7 — PHASE 5 : DASHBOARD
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(9600,0)">
+  <rect width="1600" height="900" fill="#04141a"/>
+  <rect x="0" y="0" width="8" height="900" fill="#06b6d4"/>
+
+  <text x="90" y="75" class="title-slide">Phase 5 — Tableau de bord interactif</text>
+  <text x="90" y="115" class="body-sm">dashboard_covid.html · 1.2 MB · Autonome · Plotly.js 2.27 · Zéro serveur</text>
+  <line x1="90" y1="130" x2="1510" y2="130" stroke="#0a3a4a" stroke-width="1.5"/>
+
+  <!-- Layout mockup du dashboard -->
+  <rect x="60" y="148" width="900" height="680" rx="10" fill="#0a1e28" stroke="#06b6d4" stroke-width="1.5"/>
+  <text x="65" y="142" class="body-xs" style="fill:#06b6d4;">Aperçu de la mise en page</text>
+
+  <!-- Header mockup -->
+  <rect x="70" y="158" width="880" height="50" rx="6" fill="#1a3a4a"/>
+  <text x="90" y="190" class="body-xs">📊 Tableau de bord COVID-19 France</text>
+  <rect x="760" y="168" width="180" height="30" rx="15" fill="#06b6d4" opacity="0.3"/>
+  <text x="850" y="188" text-anchor="middle" class="body-xs">Vague 5 active</text>
+
+  <!-- Controls -->
+  <rect x="70" y="216" width="880" height="55" rx="6" fill="#0f2830"/>
+  <rect x="80" y="226" width="560" height="16" rx="8" fill="#1a4a5a"/>
+  <rect x="80" y="226" width="420" height="16" rx="8" fill="#06b6d4" opacity="0.5"/>
+  <circle cx="500" cy="234" r="10" fill="#06b6d4"/>
+  <text x="660" y="252" class="body-xs">Jan 2022</text>
+  <rect x="760" y="225" width="180" height="38" rx="6" fill="#1a3a4a"/>
+  <text x="850" y="250" text-anchor="middle" class="body-xs">Hosp. /100K ▾</text>
+
+  <!-- KPI cards -->
+  <rect x="70" y="279" width="166" height="72" rx="6" fill="#1a3040"/>
+  <text x="90" y="302" class="body-xs" style="fill:#94a3b8;">HOSPITALISÉS</text>
+  <text x="90" y="335" style="font:bold 38px Arial;fill:#fff;">32 441</text>
+
+  <rect x="244" y="279" width="166" height="72" rx="6" fill="#1a3040"/>
+  <text x="264" y="302" class="body-xs" style="fill:#94a3b8;">RÉANIMATION</text>
+  <text x="264" y="335" style="font:bold 38px Arial;fill:#ef4444;">3 820</text>
+
+  <rect x="418" y="279" width="166" height="72" rx="6" fill="#1a3040"/>
+  <text x="438" y="302" class="body-xs" style="fill:#94a3b8;">DÉCÈS CUM.</text>
+  <text x="438" y="335" style="font:bold 38px Arial;fill:#fff;">103 K</text>
+
+  <rect x="592" y="279" width="166" height="72" rx="6" fill="#1a3040"/>
+  <text x="612" y="302" class="body-xs" style="fill:#94a3b8;">POSITIVITÉ 7j</text>
+  <text x="612" y="335" style="font:bold 38px Arial;fill:#f59e0b;">31.2%</text>
+
+  <rect x="766" y="279" width="174" height="72" rx="6" fill="#1a3040"/>
+  <text x="786" y="302" class="body-xs" style="fill:#94a3b8;">VACCINATION</text>
+  <text x="786" y="335" style="font:bold 38px Arial;fill:#22c55e;">72.8%</text>
+
+  <!-- Row 1 charts -->
+  <rect x="70" y="360" width="520" height="210" rx="6" fill="#0c2030"/>
+  <!-- Courbe simulée -->
+  <polyline points="90,540 130,510 170,490 210,430 250,390 290,350 330,380 370,360 410,400 440,450 480,480 560,530"
+            fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <polyline points="90,560 130,550 170,545 210,530 250,515 290,500 330,508 370,505 410,515 440,525 480,535 560,545"
+            fill="none" stroke="#ef4444" stroke-width="2"/>
+  <text x="90" y="380" class="body-xs" style="fill:#7ecfff;">Évolution nationale — Hospitalisés &amp; Réa</text>
+  <line x1="440" y1="360" x2="440" y2="570" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4"/>
+
+  <rect x="600" y="360" width="350" height="210" rx="6" fill="#0c2030"/>
+  <!-- France silhouette (simplifiée) -->
+  <polygon points="700,460 720,430 750,415 780,420 810,440 820,465 810,490 785,500 755,498 725,488 700,460"
+           fill="none" stroke="#3b82f6" stroke-width="1.5"/>
+  <polygon points="695,455 715,425 745,410 775,415 805,435 815,460 805,485 780,495 750,493 720,483 695,455"
+           fill="#3b82f6" opacity="0.35"/>
+  <text x="620" y="380" class="body-xs" style="fill:#7ecfff;">Carte France — Hosp. /100K</text>
+
+  <!-- Row 2 charts -->
+  <rect x="70" y="580" width="400" height="200" rx="6" fill="#0c2030"/>
+  <text x="90" y="600" class="body-xs" style="fill:#7ecfff;">Top 15 départements</text>
+  <rect x="90" y="612" width="280" height="18" rx="4" fill="#ef4444" opacity="0.7"/>
+  <rect x="90" y="636" width="240" height="18" rx="4" fill="#ef4444" opacity="0.6"/>
+  <rect x="90" y="660" width="220" height="18" rx="4" fill="#3b82f6" opacity="0.6"/>
+  <rect x="90" y="684" width="200" height="18" rx="4" fill="#3b82f6" opacity="0.55"/>
+  <rect x="90" y="708" width="185" height="18" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <rect x="90" y="732" width="170" height="18" rx="4" fill="#3b82f6" opacity="0.45"/>
+  <text x="90" y="768" class="body-xs">🔴 Cluster 0 🔵 Cluster 1</text>
+
+  <rect x="480" y="580" width="470" height="200" rx="6" fill="#0c2030"/>
+  <text x="500" y="600" class="body-xs" style="fill:#7ecfff;">Positivité 7j vs Hosp. /100K</text>
+  <!-- Points scatter -->
+  <circle cx="540" cy="740" r="8" fill="#3b82f6" opacity="0.8"/>
+  <circle cx="580" cy="700" r="8" fill="#3b82f6" opacity="0.8"/>
+  <circle cx="620" cy="680" r="8" fill="#ef4444" opacity="0.8"/>
+  <circle cx="660" cy="650" r="8" fill="#3b82f6" opacity="0.8"/>
+  <circle cx="700" cy="720" r="8" fill="#3b82f6" opacity="0.8"/>
+  <circle cx="740" cy="640" r="8" fill="#ef4444" opacity="0.8"/>
+  <circle cx="780" cy="690" r="8" fill="#3b82f6" opacity="0.8"/>
+  <circle cx="820" cy="660" r="8" fill="#3b82f6" opacity="0.8"/>
+  <circle cx="860" cy="750" r="8" fill="#3b82f6" opacity="0.8"/>
+  <line x1="500" y1="770" x2="940" y2="770" stroke="#2a4a5a" stroke-width="1"/>
+  <line x1="500" y1="770" x2="500" y2="610" stroke="#2a4a5a" stroke-width="1"/>
+
+  <!-- Panneau droite : détails techniques -->
+  <rect x="980" y="148" width="570" height="680" rx="10" fill="#0a1a24" stroke="#06b6d4" stroke-width="1.5"/>
+  <text x="1000" y="185" class="h3">Architecture technique</text>
+
+  <rect x="998" y="196" width="534" height="130" rx="6" fill="#061420"/>
+  <text x="1016" y="222" class="body-xs" style="fill:#06b6d4;">Données embarquées dans le HTML</text>
+  <text x="1016" y="252" class="mono-sm">NAT  : 1 149 dates × 10 métriques  (~84 KB)</text>
+  <text x="1016" y="278" class="mono-sm">DEPT : 101 depts × 6 × 167 semaines (~536 KB)</text>
+  <text x="1016" y="304" class="mono-sm">GEO  : GeoJSON simplifié            (~547 KB)</text>
+
+  <text x="1000" y="356" class="h3">Mise à jour efficace Plotly.js</text>
+  <rect x="998" y="366" width="534" height="180" rx="6" fill="#061420"/>
+  <text x="1016" y="394" class="mono-sm" style="fill:#7effa8;">// Restyle (données seulement)</text>
+  <text x="1016" y="420" class="mono-sm">Plotly.restyle('ch-map', {</text>
+  <text x="1016" y="446" class="mono-sm">  locations: [locs], z: [vals]</text>
+  <text x="1016" y="472" class="mono-sm">}, 0);</text>
+  <text x="1016" y="506" class="mono-sm" style="fill:#7effa8;">// Relayout (curseur seulement)</text>
+  <text x="1016" y="532" class="mono-sm">Plotly.relayout('ch-nat', {</text>
+  <text x="1016" y="558" class="mono-sm">  'shapes[7].x0': WDATES[i]</text>
+
+  <text x="1000" y="590" class="h3">6 indicateurs disponibles</text>
+  <text x="1016" y="622" class="body-xs">hosp_rate · new_hosp_rate · tx_pos_7j</text>
+  <text x="1016" y="650" class="body-xs">couv_complet · icu_pressure · cfr</text>
+
+  <text x="1000" y="690" class="h3">Interactions</text>
+  <text x="1016" y="720" class="body-xs">Curseur → KPIs + Carte + Barres + Scatter</text>
+  <text x="1016" y="748" class="body-xs">Clic dept → Courbe temporelle détaillée</text>
+  <text x="1016" y="776" class="body-xs">Dropdown → Change indicateur carte + barres</text>
+  <text x="1016" y="804" class="body-xs">Badge → Vague épidémique active</text>
+
+  <text x="1550" y="875" text-anchor="end" class="slide-num">7 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 8 — CONVENTIONS ET DÉCISIONS CLÉS
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(0,900)">
+  <!-- Réutiliser l'espace : SLIDE 8 dans la rangée du bas -->
+  <!-- Pour simplifier, on regroupe en une seule bande de slides supplémentaires -->
+  <!-- Mais comme viewBox est 11200×6300, utilisons les positions Y=900..1800 etc. -->
+  <!-- Non — on reste dans 11200×6300, les slides 8-9 sont en dessous -->
+  <!-- translate(0,900) = second row, same x positions -->
+
+  <!-- Slide 8 à x=0, y=900 -->
+  <rect width="1600" height="900" fill="#0c1020"/>
+  <rect x="0" y="0" width="8" height="900" fill="#a855f7"/>
+
+  <text x="90" y="75" class="title-slide">Conventions et décisions de conception</text>
+  <line x1="90" y1="95" x2="1510" y2="95" stroke="#2a1a4a" stroke-width="1.5"/>
+
+  <!-- Codes département -->
+  <rect x="60" y="115" width="720" height="280" rx="10" fill="#0d0a1a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="80" y="148" class="h3">Codes département — normalize_dep()</text>
+  <text x="80" y="180" class="body-xs">Point d'entrée unique pour toute normalisation de code externe</text>
+  <rect x="80" y="192" width="680" height="185" rx="6" fill="#070514"/>
+  <text x="100" y="220" class="body-xs" style="fill:#8b5cf6;">Entrée</text>
+  <text x="340" y="220" class="body-xs" style="fill:#8b5cf6;">Sortie</text>
+  <text x="560" y="220" class="body-xs" style="fill:#8b5cf6;">Règle</text>
+  <line x1="80" y1="228" x2="760" y2="228" stroke="#2a1a4a" stroke-width="1"/>
+  <text x="100" y="254" class="mono-sm">"1", 1, "01", "DEP-01"</text>
+  <text x="340" y="254" class="mono-sm">"01"</text>
+  <text x="560" y="254" class="body-xs">zfill(2)</text>
+  <text x="100" y="284" class="mono-sm">"2A", "2B"</text>
+  <text x="340" y="284" class="mono-sm">"2A", "2B"</text>
+  <text x="560" y="284" class="body-xs">Corse — conservés</text>
+  <text x="100" y="314" class="mono-sm">"971" → "976"</text>
+  <text x="340" y="314" class="mono-sm">"971" → "976"</text>
+  <text x="560" y="314" class="body-xs">DOM — 3 chiffres</text>
+  <text x="100" y="344" class="mono-sm">"00", "20"</text>
+  <text x="340" y="344" class="mono-sm">SUPPRIMÉS</text>
+  <text x="560" y="344" class="body-xs">Codes parasites / Corse avant 1976</text>
+  <text x="100" y="370" class="mono-sm">col "jour" ← pd.to_datetime(errors="coerce")</text>
+
+  <!-- RobustScaler vs Standard -->
+  <rect x="800" y="115" width="740" height="280" rx="10" fill="#0d0a1a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="820" y="148" class="h3">RobustScaler — pourquoi pas StandardScaler ?</text>
+  <text x="820" y="180" class="body-xs">Les départements atypiques (Paris, DOM) fausseraient la normalisation standard</text>
+
+  <rect x="820" y="192" width="300" height="185" rx="6" fill="#070514"/>
+  <text x="840" y="220" class="body-xs" style="fill:#ef4444;">StandardScaler</text>
+  <text x="840" y="248" class="mono-sm">centre = moyenne</text>
+  <text x="840" y="274" class="mono-sm">échelle = std_dev</text>
+  <text x="840" y="304" class="body-xs">Sensible aux outliers</text>
+  <text x="840" y="330" class="body-xs">Paris (pop. 2.2M) tire</text>
+  <text x="840" y="356" class="body-xs">la moyenne vers le haut</text>
+
+  <rect x="1134" y="192" width="390" height="185" rx="6" fill="#070514"/>
+  <text x="1154" y="220" class="body-xs" style="fill:#22c55e;">RobustScaler ✓</text>
+  <text x="1154" y="248" class="mono-sm">centre = médiane</text>
+  <text x="1154" y="274" class="mono-sm">échelle = IQR (Q3−Q1)</text>
+  <text x="1154" y="304" class="body-xs">Résistant aux outliers</text>
+  <text x="1154" y="330" class="body-xs">50% des depts définissent</text>
+  <text x="1154" y="356" class="body-xs">la référence de centrage</text>
+
+  <!-- Clip lower=0 -->
+  <rect x="60" y="415" width="480" height="200" rx="10" fill="#0d0a1a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="80" y="448" class="h3">clip(lower=0) sur les diff()</text>
+  <text x="80" y="480" class="body-xs">Les stocks hosp/réa/dc sont cumulés.</text>
+  <text x="80" y="508" class="body-xs">Les diff() négatifs = corrections rétroactives SPF</text>
+  <text x="80" y="536" class="body-xs">→ pas un flux réel → clippés à 0</text>
+  <text x="80" y="568" class="mono-sm">new_hosp = diff(hosp).clip(lower=0)</text>
+  <text x="80" y="598" class="body-xs">Conserver les négatifs fausserait la moyenne 7j</text>
+
+  <!-- TimeSeriesSplit -->
+  <rect x="560" y="415" width="480" height="200" rx="10" fill="#0d0a1a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="580" y="448" class="h3">TimeSeriesSplit — intégrité temporelle</text>
+  <text x="580" y="480" class="body-xs">KFold classique = data leakage temporel</text>
+  <text x="580" y="508" class="body-xs">TimeSeriesSplit = validation toujours dans le futur</text>
+  <rect x="580" y="520" width="440" height="80" rx="4" fill="#070514"/>
+  <text x="598" y="548" class="mono-sm">Fold 1: Train[0..n1]  Val[n1..n2]</text>
+  <text x="598" y="572" class="mono-sm">Fold 2: Train[0..n2]  Val[n2..n3]</text>
+  <text x="598" y="596" class="mono-sm">Fold k: Train grow →  Val avance</text>
+
+  <!-- Pipeline sklearn -->
+  <rect x="1060" y="415" width="480" height="200" rx="10" fill="#0d0a1a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="1080" y="448" class="h3">Pipeline sklearn — no data leakage</text>
+  <text x="1080" y="480" class="body-xs">Le RobustScaler est dans le Pipeline :</text>
+  <rect x="1080" y="490" width="440" height="108" rx="4" fill="#070514"/>
+  <text x="1098" y="516" class="mono-sm">Pipeline([</text>
+  <text x="1098" y="540" class="mono-sm">  ("scaler", RobustScaler()),</text>
+  <text x="1098" y="564" class="mono-sm">  ("model",  HistGB(...))</text>
+  <text x="1098" y="588" class="mono-sm">])</text>
+  <text x="1080" y="608" class="body-xs">Scaler fitté uniquement sur X_train à chaque fold</text>
+
+  <!-- Exclusion R0 -->
+  <rect x="60" y="638" width="720" height="160" rx="10" fill="#0d0a1a" stroke="#ef4444" stroke-width="1"/>
+  <text x="80" y="672" class="h3" style="fill:#ef4444;">Pourquoi R0 est exclu du clustering et des features ML ?</text>
+  <text x="80" y="704" class="body-xs">Taux de remplissage : 9.5% → données quasi-absentes</text>
+  <text x="80" y="732" class="body-xs">Données arrêtées en 2022 → inclure R0 supprimerait ~70% des lignes après dropna()</text>
+  <text x="80" y="760" class="body-xs">Après remplissage par la médiane → valeur quasi-constante → aucun pouvoir discriminant</text>
+  <text x="80" y="788" class="body-xs">Ti (incidence) exclue des features ML pour la même raison (65% fill, arrêt 2022)</text>
+
+  <!-- DOM -->
+  <rect x="800" y="638" width="740" height="160" rx="10" fill="#0d0a1a" stroke="#06b6d4" stroke-width="1"/>
+  <text x="820" y="672" class="h3">Traitement des DOM</text>
+  <text x="820" y="704" class="body-xs">Mis de côté avant le clustering K-Means métropolitain (profils structurellement différents)</text>
+  <text x="820" y="732" class="body-xs">Clustering Phase 3 : marqués dbscan_cluster = -2 (hors analyse densité)</text>
+  <text x="820" y="760" class="body-xs">Réassignés au centroïde K-Means le plus proche via predict() sur le modèle ajusté</text>
+  <text x="820" y="788" class="body-xs">Feature ML : is_dom = 1 → le modèle apprend la correction DOM implicitement</text>
+
+  <text x="1550" y="875" text-anchor="end" class="slide-num">8 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SLIDE 9 — RÉSULTATS ET CONCLUSIONS
+     ═══════════════════════════════════════════════════════════ -->
+<g transform="translate(1600,900)">
+  <rect width="1600" height="900" fill="#0f1a0c"/>
+  <rect x="0" y="0" width="8" height="900" fill="#22c55e"/>
+
+  <text x="90" y="75" class="title-slide">Résultats et conclusions</text>
+  <line x1="90" y1="95" x2="1510" y2="95" stroke="#1a3a1a" stroke-width="1.5"/>
+
+  <!-- Grands chiffres -->
+  <text x="120" y="185" class="num-big">113K</text>
+  <text x="120" y="220" class="num-label">lignes × 47 colonnes</text>
+  <text x="120" y="248" class="body-xs">master_dept_daily.csv</text>
+
+  <line x1="320" y1="130" x2="320" y2="280" stroke="#1a3a1a" stroke-width="1"/>
+
+  <text x="360" y="185" class="num-big">0.974</text>
+  <text x="360" y="220" class="num-label">R² test — HistGradBoost</text>
+  <text x="360" y="248" class="body-xs">MAE = 1.14 hosp/100K · MAPE = 5.8%</text>
+
+  <line x1="620" y1="130" x2="620" y2="280" stroke="#1a3a1a" stroke-width="1"/>
+
+  <text x="660" y="185" class="num-big">k=2</text>
+  <text x="660" y="220" class="num-label">clusters K-Means</text>
+  <text x="660" y="248" class="body-xs">Silhouette 0.24 · 25 vs 71 depts</text>
+
+  <line x1="870" y1="130" x2="870" y2="280" stroke="#1a3a1a" stroke-width="1"/>
+
+  <text x="910" y="185" class="num-big">1.2MB</text>
+  <text x="910" y="220" class="num-label">dashboard HTML autonome</text>
+  <text x="910" y="248" class="body-xs">Plotly.js · 167 semaines · 101 depts</text>
+
+  <line x1="90" y1="290" x2="1510" y2="290" stroke="#1a3a1a" stroke-width="1.5"/>
+
+  <!-- Points clés -->
+  <rect x="60" y="315" width="700" height="430" rx="10" fill="#060f04" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="80" y="350" class="h3">Points clés du pipeline</text>
+
+  <text x="80" y="388" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="388" class="body-xs">Ingestion robuste : 17 sources avec dégradation gracieuse</text>
+
+  <text x="80" y="422" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="422" class="body-xs">normalize_dep() — point unique de normalisation géographique</text>
+
+  <text x="80" y="456" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="456" class="body-xs">Décalage vaccinal 14j pour modéliser l'immunité effective</text>
+
+  <text x="80" y="490" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="490" class="body-xs">clip(lower=0) sur les diff() pour corriger les corrections SPF</text>
+
+  <text x="80" y="524" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="524" class="body-xs">RobustScaler résistant aux outliers géographiques</text>
+
+  <text x="80" y="558" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="558" class="body-xs">TimeSeriesSplit — intégrité temporelle pour le CV</text>
+
+  <text x="80" y="592" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="592" class="body-xs">Pipeline sklearn — RobustScaler intégré, no data leakage</text>
+
+  <text x="80" y="626" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="626" class="body-xs">8 modèles + 2 ensembles comparés de façon rigoureuse</text>
+
+  <text x="80" y="660" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="660" class="body-xs">RandomizedSearchCV — 200 fits pour le meilleur modèle</text>
+
+  <text x="80" y="694" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="694" class="body-xs">Tableau de bord HTML autonome — aucun serveur requis</text>
+
+  <text x="80" y="728" style="font:bold 28px Arial;fill:#22c55e;">✓</text>
+  <text x="115" y="728" class="body-xs">Données intégrées en JSON — 5 niveaux de granularité</text>
+
+  <!-- Limites & perspectives -->
+  <rect x="780" y="315" width="760" height="430" rx="10" fill="#060f04" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="800" y="350" class="h3" style="fill:#f59e0b;">Limites &amp; perspectives</text>
+
+  <text x="800" y="388" style="font:bold 28px Arial;fill:#f59e0b;">⚠</text>
+  <text x="835" y="388" class="body-xs">R0 / Ti non intégrés (fill &lt;65%) — source à consolider</text>
+
+  <text x="800" y="422" style="font:bold 28px Arial;fill:#f59e0b;">⚠</text>
+  <text x="835" y="422" class="body-xs">Variantes COVID non reliées aux hospitalisations (national seulement)</text>
+
+  <text x="800" y="456" style="font:bold 28px Arial;fill:#f59e0b;">⚠</text>
+  <text x="835" y="456" class="body-xs">Silhouette 0.24 : structure modérée, k=2 est pragmatique</text>
+
+  <text x="800" y="490" style="font:bold 28px Arial;fill:#f59e0b;">⚠</text>
+  <text x="835" y="490" class="body-xs">Test set = Mai→Août 2022 seulement (Omicron BA.2/BA.5)</text>
+
+  <text x="800" y="524" style="font:bold 28px Arial;fill:#f59e0b;">⚠</text>
+  <text x="835" y="524" class="body-xs">Données figées à Mars 2023 — sources fermées depuis</text>
+
+  <line x1="800" y1="560" x2="1520" y2="560" stroke="#1a3a1a" stroke-width="1"/>
+
+  <text x="800" y="596" style="font:bold 28px Arial;fill:#22c55e;">→</text>
+  <text x="835" y="596" class="body-xs">Modèle LSTM pour séries temporelles longues (mémoire)</text>
+
+  <text x="800" y="630" style="font:bold 28px Arial;fill:#22c55e;">→</text>
+  <text x="835" y="630" class="body-xs">Prophet (Facebook) pour décomposition tendance/saisonnalité</text>
+
+  <text x="800" y="664" style="font:bold 28px Arial;fill:#22c55e;">→</text>
+  <text x="835" y="664" class="body-xs">Intégration variantes comme feature catégorielle (Delta, Omicron…)</text>
+
+  <text x="800" y="698" style="font:bold 28px Arial;fill:#22c55e;">→</text>
+  <text x="835" y="698" class="body-xs">Clustering hiérarchique pour dégager des sous-groupes régionaux</text>
+
+  <text x="800" y="732" style="font:bold 28px Arial;fill:#22c55e;">→</text>
+  <text x="835" y="732" class="body-xs">Dashboard avec animations temporelles automatiques (Play/Pause)</text>
+
+  <!-- Footer -->
+  <rect x="60" y="775" width="1480" height="60" rx="8" fill="#0a1a0c"/>
+  <text x="800" y="812" text-anchor="middle" class="body-sm">
+    Python · pandas · numpy · geopandas · scikit-learn · scipy · Plotly.js
+    · SPF · VAC-SI · SI-DEP · INSEE · AMP Métropole · DREES · Ameli · OpenCovid19-FR
+  </text>
+
+  <text x="1550" y="875" text-anchor="end" class="slide-num">9 / 9</text>
+</g>
+
+<!-- ═══════════════════════════════════════════════════════════
+     Définitions SVG globales (flèches etc.)
+     ═══════════════════════════════════════════════════════════ -->
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+    <polygon points="0 0, 10 3.5, 0 7" fill="#7ecfff"/>
+  </marker>
+</defs>
+
+</svg>
