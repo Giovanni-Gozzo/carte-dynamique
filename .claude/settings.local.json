@@ -22,7 +22,14 @@
       "Bash(brew --version)",
       "Bash(git -C /Users/gmailgozzo/covid19 status)",
       "Bash(brew install *)",
-      "Bash(gh --version)"
+      "Bash(gh --version)",
+      "Bash(git branch *)",
+      "Bash(gh repo *)",
+      "Bash(git remote *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(pip install *)",
+      "Bash(pip3 install *)"
     ]
   }
 }
